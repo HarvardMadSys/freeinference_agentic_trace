@@ -253,13 +253,15 @@ If you use the dataset or artifact in your research, please cite our paper:
 
 ```bibtex
 @misc{nixon2026requests,
-  title        = {From Requests to Sessions: A Large-Scale Characterization
-                  of Human-Driven Agentic Workloads},
-  author       = {Nixon, William and Tian, Muxin and Zheng, Yunjia
-                  and Gunawi, Haryadi S. and Yang, Juncheng},
-  year         = {2026},
-  publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.23903440},
-  url          = {https://doi.org/10.5281/zenodo.23903440}
+  title         = {A Large-Scale Characterization of Human-Driven
+                   Agentic Workloads},
+  author        = {Nixon, William and Tian, Muxin and Zheng, Yunjia
+                   and Gunawi, Haryadi S. and Yang, Juncheng},
+  year          = {2026},
+  eprint        = {2612.11778},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.NI},
+  doi           = {10.48550/arXiv.2612.11778},
+  url           = {https://arxiv.org/abs/2612.11778}
 }
 ```
